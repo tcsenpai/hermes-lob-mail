@@ -13,12 +13,15 @@ Hermes Agent skill for sending physical mail via [Lob.com](https://lob.com) API.
 
 ## Install
 
+**With skills.sh (recommended):**
 ```bash
-# Clone into your Hermes skills directory
-git clone https://github.com/tcsenpai/hermes-lob-mail.git ~/.hermes/skills/email/lob-physical-mail
+npx skills add tcsenpai/hermes-lob-mail
 ```
 
-Or copy `SKILL.md` and `references/` into your existing skill directory.
+**Or manually with Hermes:**
+```bash
+git clone https://github.com/tcsenpai/hermes-lob-mail.git ~/.hermes/skills/email/lob-physical-mail
+```
 
 ## Setup
 
@@ -108,10 +111,11 @@ Test mode: completely free.
 
 ```
 hermes-lob-mail/
-├── SKILL.md                    # Main skill file (Hermes Agent)
-├── README.md                   # This file
-└── references/
-    └── templates.md            # HTML letter templates
+├── README.md
+└── lob-physical-mail/          # skill directory (name matches SKILL.md frontmatter)
+    ├── SKILL.md                # Main skill file
+    └── references/
+        └── templates.md        # HTML letter templates
 ```
 
 ## License
